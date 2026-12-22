@@ -76,15 +76,18 @@ Logs, metrics, traces and more in one product.
 | [DeepFlow](https://deepflow.io) | Zero-code observability for cloud native and AI apps using eBPF | 🟢 | [GitHub](https://github.com/deepflowio/deepflow) |
 | [Dynatrace](https://www.dynatrace.com) | Enterprise observability with automatic discovery and causal AI | 🔵 | [Blog](https://www.dynatrace.com/news/blog/) |
 | [Elastic Observability](https://www.elastic.co/observability) | Logs, metrics, APM and profiling on the Elastic Stack | 🟢 | [GitHub](https://github.com/elastic/elasticsearch) · [Blog](https://www.elastic.co/blog/) |
+| [Gigapipe](https://gigapipe.com) | Polyglot logs, metrics, traces and profiles, formerly qryn | 🟢 | [GitHub](https://github.com/metrico/gigapipe) · [Blog](https://gigapipe.com/blog) |
 | [Grafana Cloud](https://grafana.com/products/cloud/) | Managed Grafana, Loki, Tempo, Mimir and Pyroscope | 🔵 | [Blog](https://grafana.com/blog/) |
 | [groundcover](https://www.groundcover.com) | eBPF-based observability that runs in your own cloud | 🔵 | [Blog](https://www.groundcover.com/blog) |
 | [Honeycomb](https://www.honeycomb.io) | High-cardinality event and trace analysis for debugging production | 🔵 | [Blog](https://www.honeycomb.io/blog) |
 | [HPE OpsRamp](https://www.hpe.com/us/en/products/software/opsramp-software.html) | Hybrid IT operations and observability platform from HPE | 🔵 | [Blog](https://blog.opsramp.com/) |
 | [IBM Instana](https://www.ibm.com/products/instana) | Automated full-stack observability with high-resolution metrics | 🔵 |  |
 | [ITRS](https://www.itrsgroup.com) | Monitoring and observability for financial services and regulated industries | 🔵 | [Blog](https://www.itrsgroup.com/blog) |
+| [Kloudfuse](https://www.kloudfuse.com) | Unified observability deployed in your own cloud | 🔵 | [Blog](https://www.kloudfuse.com/blog) |
 | [KloudMate](https://www.kloudmate.com) | OpenTelemetry-based observability and incident management | 🔵 | [Blog](https://blog.kloudmate.com/) |
 | [Last9](https://last9.io) | Telemetry platform built for high-cardinality data | 🔵 | [Blog](https://last9.io/blog/) |
 | [LogicMonitor](https://www.logicmonitor.com) | Hybrid infrastructure observability with AIOps | 🔵 | [Blog](https://www.logicmonitor.com/blog) |
+| [Mackerel](https://mackerel.io) | Server, cloud and application monitoring from Hatena | 🔵 | [GitHub](https://github.com/mackerelio/mackerel-agent) · [Blog](https://mackerel.io/ja/blog/) |
 | [ManageEngine Applications Manager](https://www.manageengine.com/products/applications_manager/) | Application and infrastructure monitoring for on-premises and cloud | 🔵 | [Blog](https://www.manageengine.com/blog/) |
 | [ManageEngine OpManager Nexus](https://www.manageengine.com/it-operations-management/) | Full-stack observability, self-hosted or SaaS, including the former Site24x7 Observability | 🔵 | [Blog](https://www.manageengine.com/blog/) |
 | [Middleware](https://middleware.io) | Full-stack cloud observability with an AI operations agent | 🔵 | [Blog](https://middleware.io/blog/) |
@@ -96,6 +99,7 @@ Logs, metrics, traces and more in one product.
 | [OpenSearch Observability](https://opensearch.org/platform/observability/) | Search and analytics suite with log, trace and metric analysis | 🟢 | [GitHub](https://github.com/opensearch-project/OpenSearch) · [Blog](https://opensearch.org/blog/) |
 | [ScienceLogic](https://sciencelogic.com) | Hybrid IT monitoring and AIOps | 🔵 | [Blog](https://sciencelogic.com/blog) |
 | [Sematext](https://sematext.com) | Logs, infrastructure, synthetics and user monitoring | 🔵 | [Blog](https://sematext.com/blog/) |
+| [ServicePilot](https://www.servicepilot.com/en/) | Full-stack monitoring for hybrid IT, networks and mainframes | 🔵 | [Blog](https://www.servicepilot.com/en/blog/) |
 | [SigNoz](https://signoz.io) | OpenTelemetry-native logs, metrics and traces on ClickHouse | 🟢 | [GitHub](https://github.com/SigNoz/signoz) · [Blog](https://signoz.io/blog/) |
 | [SkyWalking](https://skywalking.apache.org) | Apache APM and observability platform for distributed systems | 🟢 | [GitHub](https://github.com/apache/skywalking) · [Blog](https://skywalking.apache.org/blog/) |
 | [SolarWinds Observability](https://www.solarwinds.com/solarwinds-observability) | Hybrid observability for networks, infrastructure, apps and databases | 🔵 | [Blog](https://www.solarwinds.com/blog/category/monitoring-and-observability) |
@@ -129,6 +133,7 @@ Collect, store and query numeric telemetry.
 | [TDengine](https://tdengine.com) | Time series database for IoT and industrial data | 🟢 | [GitHub](https://github.com/taosdata/TDengine) · [Blog](https://tdengine.com/blog/) |
 | [Thanos](https://thanos.io) | Highly available Prometheus with unlimited retention | 🟢 | [GitHub](https://github.com/thanos-io/thanos) · [Blog](https://thanos.io/blog/) |
 | [TimescaleDB](https://www.tigerdata.com) | PostgreSQL extension for time series and analytics | 🟢 | [GitHub](https://github.com/timescale/timescaledb) · [Blog](https://www.tigerdata.com/blog) |
+| [Trickster](https://trickstercache.org) | Caching proxy that speeds up time series dashboards | 🟢 | [GitHub](https://github.com/trickstercache/trickster) · [Blog](https://trickstercache.org/blog/) |
 
 ### Infrastructure and Server Monitoring
 
@@ -142,14 +147,17 @@ Hosts, services and hybrid IT estates.
 | [Cockpit](https://cockpit-project.org) | Web console for managing and inspecting Linux servers | 🟢 | [GitHub](https://github.com/cockpit-project/cockpit) · [Blog](https://cockpit-project.org/blog/) |
 | [collectd](https://www.collectd.org) | Long-standing system statistics collection daemon | 🟢 | [GitHub](https://github.com/collectd/collectd) |
 | [Glances](https://nicolargo.github.io/glances/) | Cross-platform system monitor for terminal and web | 🟢 | [GitHub](https://github.com/nicolargo/glances) |
+| [htop](https://htop.dev) | Interactive process viewer for the terminal | 🟢 | [GitHub](https://github.com/htop-dev/htop) |
 | [Icinga](https://icinga.com) | Scalable infrastructure monitoring that grew out of Nagios | 🟢 | [GitHub](https://github.com/Icinga/icinga2) · [Blog](https://icinga.com/blog/) |
 | [Monit](https://mmonit.com/monit/) | Small utility for managing and monitoring Unix processes | 🟢 |  |
 | [Munin](https://munin-monitoring.org) | Networked resource monitoring with simple graphs | 🟢 | [GitHub](https://github.com/munin-monitoring/munin) |
 | [Naemon](https://www.naemon.io) | Fast and stable monitoring core based on Nagios | 🟢 | [GitHub](https://github.com/naemon/naemon-core) · [Blog](https://www.naemon.io/news/) |
 | [Nagios](https://www.nagios.org) | Veteran host and service monitoring engine | 🟢 | [GitHub](https://github.com/NagiosEnterprises/nagioscore) |
 | [Netdata](https://www.netdata.cloud) | Per-second monitoring with near-zero configuration | 🟢 | [GitHub](https://github.com/netdata/netdata) · [Blog](https://www.netdata.cloud/blog/) |
+| [Node Exporter](https://github.com/prometheus/node_exporter) | Prometheus exporter for host and OS metrics | 🟢 | [Blog](https://prometheus.io/blog/) |
 | [OpenNMS](https://www.opennms.com) | Enterprise-grade network and service monitoring | 🟢 | [GitHub](https://github.com/OpenNMS/opennms) · [Blog](https://www.opennms.com/blog/) |
 | [Percepio Tracealyzer](https://percepio.com) | Tracing and observability for embedded and RTOS software | 🔵 | [Blog](https://percepio.com/category/blog-rtos-debug-portal/) |
+| [Performance Co-Pilot](https://pcp.io) | System performance monitoring and analysis toolkit | 🟢 | [GitHub](https://github.com/performancecopilot/pcp) |
 | [Sensu](https://sensu.io) | Monitoring-as-code pipeline for multi-cloud infrastructure | 🟢 | [GitHub](https://github.com/sensu/sensu-go) |
 | [Telegraf](https://www.influxdata.com/time-series-platform/telegraf/) | Plugin-driven agent for collecting and sending metrics | 🟢 | [GitHub](https://github.com/influxdata/telegraf) · [Blog](https://www.influxdata.com/blog/) |
 | [Virtana](https://www.virtana.com) | Hybrid infrastructure and AI factory observability | 🔵 | [Blog](https://www.virtana.com/blog/) |
@@ -168,6 +176,7 @@ Collect, search and analyze logs.
 | [ClickHouse](https://clickhouse.com) | Column-oriented database behind many observability backends | 🟢 | [GitHub](https://github.com/ClickHouse/ClickHouse) · [Blog](https://clickhouse.com/blog) |
 | [CrowdStrike Falcon LogScale](https://www.crowdstrike.com/en-us/platform/next-gen-siem/falcon-logscale/) | Index-free log management, formerly Humio | 🔵 | [Blog](https://www.crowdstrike.com/en-us/blog/) |
 | [Dozzle](https://dozzle.dev) | Real-time log viewer for Docker containers | 🟢 | [GitHub](https://github.com/amir20/dozzle) |
+| [GoAccess](https://goaccess.io) | Real-time web log analyzer for terminal and browser | 🟢 | [GitHub](https://github.com/allinurl/goaccess) |
 | [Gonzo](https://github.com/control-theory/gonzo) | Terminal UI for live log analysis | 🟢 | [Blog](https://www.controltheory.com/blog/) |
 | [Graylog](https://graylog.org) | Centralized log management and SIEM | 🟡 | [GitHub](https://github.com/Graylog2/graylog2-server) · [Blog](https://graylog.org/blog/) |
 | [Hydrolix](https://hydrolix.io) | Streaming data lake for high-volume log data | 🔵 | [Blog](https://hydrolix.io/blog/) |
@@ -192,6 +201,7 @@ Follow requests across services.
 
 | Tool | Description | Type | Links |
 |---|---|:---:|---|
+| [Apitally](https://apitally.io) | Lightweight API monitoring and analytics | 🔵 | [GitHub](https://github.com/apitally/apitally-py) · [Blog](https://apitally.io/blog) |
 | [AppSignal](https://www.appsignal.com) | APM and error tracking for Ruby, Elixir, Node.js, Python and more | 🔵 | [Blog](https://blog.appsignal.com) |
 | [Atatus](https://www.atatus.com) | APM, logs, RUM and infrastructure monitoring | 🔵 | [Blog](https://www.atatus.com/blog/) |
 | [BMC Helix](https://www.helixops.ai/products/bmc-helix-operations-management.html) | Observability and AIOps for enterprise IT operations | 🔵 | [Blog](https://blogs.helixops.ai/) |
@@ -207,6 +217,7 @@ Follow requests across services.
 | [Multiplayer](https://www.multiplayer.app) | Full-stack session recordings for debugging | 🔵 | [Blog](https://www.multiplayer.app/blog/) |
 | [Pinpoint](https://pinpoint-apm.github.io/pinpoint/) | APM for large-scale distributed systems from Naver | 🟢 | [GitHub](https://github.com/pinpoint-apm/pinpoint) |
 | [Riverbed Aternity](https://www.riverbed.com/products/end-user-experience-monitoring/) | Digital employee experience and application performance | 🔵 | [Blog](https://www.riverbed.com/blogs/) |
+| [Scouter](https://github.com/scouter-project/scouter) | APM for Java applications and their hosts | 🟢 |  |
 | [Scout Monitoring](https://www.scoutapm.com) | Developer-focused APM, errors and logs | 🔵 | [Blog](https://www.scoutapm.com/blog) |
 | [Splunk AppDynamics](https://www.splunk.com/en_us/products/splunk-appdynamics.html) | APM for hybrid and on-premises applications, formerly AppDynamics | 🔵 | [Blog](https://www.splunk.com/en_us/blog/observability.html) |
 | [Tempo](https://grafana.com/oss/tempo/) | High-scale tracing backend that only needs object storage | 🟢 | [GitHub](https://github.com/grafana/tempo) · [Blog](https://grafana.com/tags/tempo/) |
@@ -249,6 +260,7 @@ See inside clusters and the kernel.
 | [Kiali](https://kiali.io) | Observability console for the Istio service mesh | 🟢 | [GitHub](https://github.com/kiali/kiali) · [Blog](https://medium.com/kialiproject) |
 | [Komodor](https://komodor.com) | Kubernetes troubleshooting and operations with AI agents | 🔵 | [Blog](https://komodor.com/blog/) |
 | [kube-prometheus](https://github.com/prometheus-operator/kube-prometheus) | Ready-made Prometheus and Grafana monitoring for Kubernetes | 🟢 |  |
+| [Kuberhealthy](https://kuberhealthy.github.io/kuberhealthy/) | Synthetic checks that run inside Kubernetes | 🟢 | [GitHub](https://github.com/kuberhealthy/kuberhealthy) |
 | [Kubescape](https://kubescape.io) | Kubernetes security posture and runtime monitoring | 🟢 | [GitHub](https://github.com/kubescape/kubescape) · [Blog](https://kubescape.io/blog/) |
 | [Kubeshark](https://kubeshark.com) | API traffic analyzer for Kubernetes | 🟢 | [GitHub](https://github.com/kubeshark/kubeshark) · [Blog](https://kubeshark.com/blog) |
 | [kube-state-metrics](https://github.com/kubernetes/kube-state-metrics) | Exposes metrics about Kubernetes object state | 🟢 | [Blog](https://kubernetes.io/blog/) |
@@ -356,6 +368,7 @@ What users see in the browser and app.
 | [Microsoft Clarity](https://clarity.microsoft.com) | Free heatmaps and session recordings | 🔵 | [GitHub](https://github.com/microsoft/clarity) · [Blog](https://clarity.microsoft.com/blog/) |
 | [OpenReplay](https://openreplay.com) | Self-hosted session replay and product analytics | 🟢 | [GitHub](https://github.com/openreplay/openreplay) · [Blog](https://blog.openreplay.com) |
 | [PostHog](https://posthog.com) | Product analytics, replay, error tracking and LLM analytics | 🟢 | [GitHub](https://github.com/PostHog/posthog) · [Blog](https://posthog.com/blog) |
+| [rrweb](https://rrweb.com) | Library to record and replay web sessions | 🟢 | [GitHub](https://github.com/rrweb-io/rrweb) · [Blog](https://rrweb.com/blog) |
 | [RUMvision](https://www.rumvision.com) | Core Web Vitals monitoring based on real users | 🔵 | [Blog](https://www.rumvision.com/blog/) |
 | [sitespeed.io](https://www.sitespeed.io) | Web performance testing and monitoring toolkit | 🟢 | [GitHub](https://github.com/sitespeedio/sitespeed.io) · [Blog](https://www.sitespeed.io/blog/) |
 | [SpeedCurve](https://www.speedcurve.com) | Synthetic and real user web performance | 🔵 | [Blog](https://www.speedcurve.com/blog/) |
@@ -375,6 +388,7 @@ Capture, group and fix exceptions.
 | [Exceptionless](https://exceptionless.com) | Real-time error reporting for .NET and JavaScript | 🟢 | [GitHub](https://github.com/exceptionless/Exceptionless) · [Blog](https://exceptionless.com/news/) |
 | [GlitchTip](https://glitchtip.com) | Open source error tracking compatible with Sentry SDKs | 🟢 | [Blog](https://glitchtip.com/blog) |
 | [Honeybadger](https://www.honeybadger.io) | Errors, uptime and logs for web developers | 🔵 | [Blog](https://www.honeybadger.io/blog/) |
+| [Muscula](https://www.muscula.com) | Error logging and uptime monitoring for web apps | 🔵 |  |
 | [Raygun](https://raygun.com) | Crash reporting, APM and real user monitoring | 🔵 | [Blog](https://raygun.com/blog/) |
 | [Rollbar](https://rollbar.com) | Real-time error monitoring and debugging | 🔵 | [Blog](https://rollbar.com/blog/) |
 | [Sentry](https://sentry.io) | Error tracking and performance monitoring for developers | 🟡 | [GitHub](https://github.com/getsentry/sentry) · [Blog](https://blog.sentry.io) |
@@ -391,6 +405,7 @@ Test availability before users notice.
 | [Blackbox Exporter](https://github.com/prometheus/blackbox_exporter) | Prometheus probes for HTTP, DNS, TCP and ICMP | 🟢 | [Blog](https://prometheus.io/blog/) |
 | [Catchpoint](https://www.catchpoint.com) | Internet performance monitoring, now LogicMonitor | 🔵 | [Blog](https://www.logicmonitor.com/blog) |
 | [Checkly](https://www.checklyhq.com) | Monitoring as code using Playwright | 🔵 | [GitHub](https://github.com/checkly/checkly-cli) · [Blog](https://www.checklyhq.com/blog/) |
+| [Checkmate](https://checkmate.so) | Self-hosted uptime, hardware and incident monitoring | 🟢 | [GitHub](https://github.com/bluewave-labs/Checkmate) · [Blog](https://checkmate.so/blog) |
 | [Cloudprober](https://cloudprober.org) | Active monitoring to detect failures before customers do | 🟢 | [GitHub](https://github.com/cloudprober/cloudprober) |
 | [Dead Man's Snitch](https://deadmanssnitch.com) | Alerts when scheduled jobs do not run | 🔵 |  |
 | [Dotcom-Monitor](https://www.dotcom-monitor.com) | Website, API and application monitoring | 🔵 | [Blog](https://www.dotcom-monitor.com/blog/) |
@@ -451,6 +466,7 @@ Query performance and database health.
 
 | Tool | Description | Type | Links |
 |---|---|:---:|---|
+| [BetterDB](https://www.betterdb.com) | Monitoring for Valkey and Redis | 🟢 | [GitHub](https://github.com/BetterDB-inc/monitor) · [Blog](https://www.betterdb.com/blog) |
 | [Datadog Database Monitoring](https://www.datadoghq.com/product/database-monitoring/) | Query metrics and explain plans across databases | 🔵 | [Blog](https://www.datadoghq.com/blog/) |
 | [Idera SQL Diagnostic Manager](https://www.idera.com/products/sql-diagnostic-manager/) | SQL Server monitoring and diagnostics | 🔵 | [Blog](https://www.idera.com/blogs/) |
 | [Percona PMM](https://www.percona.com/software/database-tools/percona-monitoring-and-management) | Monitoring for MySQL, PostgreSQL and MongoDB | 🟢 | [GitHub](https://github.com/percona/pmm) · [Blog](https://www.percona.com/blog/) |
@@ -627,6 +643,7 @@ Reach the right person and run the response.
 
 | Tool | Description | Type | Links |
 |---|---|:---:|---|
+| [Alerta](https://alerta.io) | Consolidates and deduplicates alerts from many sources | 🟢 | [GitHub](https://github.com/alerta/alerta) |
 | [Alertmanager](https://prometheus.io/docs/alerting/latest/alertmanager/) | Deduplicates, groups and routes Prometheus alerts | 🟢 | [GitHub](https://github.com/prometheus/alertmanager) · [Blog](https://prometheus.io/blog/) |
 | [AlertOps](https://alertops.com) | Alerting and major incident management | 🔵 | [Blog](https://alertops.com/blog/) |
 | [All Quiet](https://allquiet.app) | On-call and incident management for small teams | 🔵 | [Blog](https://allquiet.app/blog) |
@@ -818,6 +835,7 @@ Watch the hardware behind models.
 | [DCGM Exporter](https://github.com/NVIDIA/dcgm-exporter) | Prometheus exporter for NVIDIA GPU metrics | 🟢 | [Blog](https://developer.nvidia.com/blog/) |
 | [GPUd](https://github.com/leptonai/gpud) | GPU health monitoring daemon | 🟢 |  |
 | [gpustat](https://github.com/wookayin/gpustat) | Compact command-line view of NVIDIA GPUs | 🟢 |  |
+| [NVIDIA GPU Exporter](https://github.com/utkuozdemir/nvidia_gpu_exporter) | Prometheus exporter for GPU metrics via nvidia-smi | 🟢 |  |
 | [nvitop](https://nvitop.readthedocs.io) | Interactive NVIDIA GPU process viewer | 🟢 | [GitHub](https://github.com/XuehaiPan/nvitop) |
 | [nvtop](https://github.com/Syllo/nvtop) | Terminal GPU monitor for many vendors | 🟢 |  |
 | [Zymtrace](https://zymtrace.com) | Continuous profiling for GPU and CPU workloads | 🔵 | [Blog](https://zymtrace.com/blog/) |
@@ -857,6 +875,7 @@ Names you may still come across, and what happened to them.
 | Baselime | Acquired by Cloudflare, now part of Cloudflare Observability |
 | Blameless | Acquired by FireHydrant |
 | Chronosphere | Acquired by Palo Alto Networks, now Cortex XCOR |
+| Circonus | Acquired by Apica in February 2024 |
 | Cronitor | Renamed Monitor.io |
 | Embrace | Acquired by Palo Alto Networks, now Cortex XCOR |
 | Galileo | Acquired by Cisco, now Splunk Agent Observability |
@@ -881,6 +900,7 @@ Names you may still come across, and what happened to them.
 | Opsgenie | Support ends April 5, 2027, replaced by Jira Service Management |
 | Promtail | End of life since March 2026, replaced by Alloy |
 | Rookout | Acquired by Dynatrace |
+| Scalyr | Acquired by SentinelOne in 2021, now SentinelOne DataSet |
 | SigLens | Archived |
 | SignalFx | Now Splunk Observability Cloud |
 | Stackify Retrace | End of life on March 31, 2027 |

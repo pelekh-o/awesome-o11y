@@ -520,6 +520,7 @@ Functions, workflows, CI/CD and jobs.
 | [Powertools for AWS Lambda](https://aws.amazon.com/powertools-for-aws-lambda/) | Tracing, logging and metrics utilities for Lambda | 🟢 | [GitHub](https://github.com/aws-powertools/powertools-lambda-python) · [Blog](https://aws.amazon.com/blogs/compute/) |
 | [Sleuth](https://www.sleuth.io) | DORA metrics and engineering efficiency | 🔵 | [Blog](https://www.sleuth.io/post) |
 | [Trunk](https://trunk.io) | Flaky test detection and CI reliability | 🔵 | [Blog](https://trunk.io/blog) |
+| [Zipline](https://zipline.fast) | GitHub Actions runners with live logs and the cost of each run, job and workflow | 🔵 | [Blog](https://zipline.fast/blog) |
 
 ### AWS Monitoring
 

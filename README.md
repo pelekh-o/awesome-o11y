@@ -745,6 +745,7 @@ Trace prompts, tool calls, tokens, cost and quality.
 | [Maxim](https://www.getmaxim.ai) | Agent simulation, evaluation and observability | 🔵 | [Blog](https://www.getmaxim.ai/blog) |
 | [Microsoft Agent 365](https://www.microsoft.com/en-us/microsoft-agent-365) | Control plane to observe, govern and secure AI agents across an organization | 🔵 | [Blog](https://techcommunity.microsoft.com/category/microsoft365/blog/agent-365-blog) |
 | [Microsoft Foundry](https://azure.microsoft.com/en-us/products/ai-foundry/observability) | AI app and agent platform with built-in tracing, evaluation and monitoring | 🔵 | [Blog](https://devblogs.microsoft.com/foundry/) |
+| [NeoMundi Python SDK](https://github.com/neomundi-io/neomundi-python-sdk) | Instruments Python AI applications and retrieves measurements through the NeoMundi API | 🟢 | [GitHub](https://github.com/neomundi-io/neomundi-python-sdk) |
 | [New Relic AI Monitoring](https://newrelic.com/platform/ai-monitoring) | LLM performance, cost and quality inside New Relic | 🔵 | [Blog](https://newrelic.com/blog/ai) |
 | [OpenLIT](https://openlit.io) | OpenTelemetry-native observability for LLMs and GPUs | 🟢 | [GitHub](https://github.com/openlit/openlit) · [Blog](https://openlit.io/blog) |
 | [Opik](https://www.comet.com/site/products/opik/) | LLM tracing, evaluation and optimization from Comet | 🟢 | [GitHub](https://github.com/comet-ml/opik) · [Blog](https://www.comet.com/site/blog/) |

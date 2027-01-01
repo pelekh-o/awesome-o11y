@@ -741,6 +741,7 @@ Trace prompts, tool calls, tokens, cost and quality.
 | [LangWatch](https://langwatch.ai) | LLM monitoring, evaluation and agent simulation | 🟢 | [GitHub](https://github.com/langwatch/langwatch) · [Blog](https://langwatch.ai/blog) |
 | [Latitude](https://latitude.so) | LLM monitoring and prompt engineering platform | 🟢 | [GitHub](https://github.com/latitude-dev/latitude-llm) · [Blog](https://latitude.so/blog) |
 | [Logfire](https://pydantic.dev/logfire) | Observability for Python and AI apps from the Pydantic team | 🔵 | [GitHub](https://github.com/pydantic/logfire) · [Blog](https://pydantic.dev/articles) |
+| [Loop City](https://loopcity.ai) | Live city view of which AI agents are working, stopped or waiting on a person | 🟢 | [GitHub](https://github.com/dcblack87/LoopCity) |
 | [Lunary](https://lunary.ai) | Analytics and monitoring for chatbots and LLM apps | 🔵 | [Blog](https://lunary.ai/blog) |
 | [Maxim](https://www.getmaxim.ai) | Agent simulation, evaluation and observability | 🔵 | [Blog](https://www.getmaxim.ai/blog) |
 | [Microsoft Agent 365](https://www.microsoft.com/en-us/microsoft-agent-365) | Control plane to observe, govern and secure AI agents across an organization | 🔵 | [Blog](https://techcommunity.microsoft.com/category/microsoft365/blog/agent-365-blog) |

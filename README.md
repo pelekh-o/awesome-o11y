@@ -799,6 +799,7 @@ Route model traffic and log usage and cost.
 | [agentgateway](https://agentgateway.dev) | Proxy for LLM, MCP and agent-to-agent traffic | 🟢 | [GitHub](https://github.com/agentgateway/agentgateway) · [Blog](https://agentgateway.dev/blog/) |
 | [Bifrost](https://www.getmaxim.ai/bifrost) | High-performance LLM gateway from Maxim | 🟢 | [GitHub](https://github.com/maximhq/bifrost) · [Blog](https://www.getmaxim.ai/bifrost/blog) |
 | [Cloudflare AI Gateway](https://developers.cloudflare.com/ai-gateway/) | Caching, rate limiting and analytics for AI calls | 🔵 | [Blog](https://blog.cloudflare.com/tag/ai-gateway/) |
+| [Infron](https://infron.ai) | Routes model requests and reports token usage and cost per request | 🔵 | [Docs](https://infron.ai/docs/observability/billing-tracking) |
 | [Kaeso](https://kaeso.app) | Self-hosted AI gateway whose request logs record cost and timing | 🟢 | [GitHub](https://github.com/logicplanes/kaeso) |
 | [Kong AI Gateway](https://konghq.com/products/kong-ai-gateway) | AI traffic governance on the Kong API gateway | 🟢 | [GitHub](https://github.com/Kong/kong) · [Blog](https://konghq.com/blog) |
 | [LiteLLM](https://www.litellm.ai) | SDK and proxy for 100+ models with cost tracking | 🟢 | [GitHub](https://github.com/BerriAI/litellm) · [Blog](https://docs.litellm.ai/blog) |
